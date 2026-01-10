@@ -1,25 +1,14 @@
 # Jupyter Notebook Template
 
-Use this template for creating Jupyter notebooks compatible with Gitpod and local environments.
-
-Once the Gitpod workspace has successfully loaded, it will install the most common dependencies used in a typical notebook.
-
-## How to use
-
-- Add your notebooks in the `./notebbook` folder.
-- Open the notebooks and run the python code.
-
-## Default dependencies
+Cuadro de Mandos de Vehículos con Streamlit
+📌 Descripción / Description
+Este proyecto construye una aplicación web interactiva con Streamlit, que permite visualizar datos de vehículos desde un archivo CSV (vehicles_us.csv).
+The project builds an interactive web application with Streamlit, allowing visualization of vehicle data from a CSV file (vehicles_us.csv).
 
 ```
 # Base ----------------------------------------
-pandas>=1.1.4
-numpy>=1.18.5
-opencv-python>=4.1.2
-matplotlib>=3.2.2
-ipyleaflet>=0.14.0
-sympy>=1.10.1
+pandas
+ plotly_express
+ streamlit
 
-# Machine learning ----------------------------
-sklearn
-```
+
