@@ -9,3 +9,12 @@ The project builds an interactive web application with Streamlit, allowing visua
 - plotly_express  
 - streamlit
 
+## 🚀 Aplicación desplegada / Deployed App
+
+Puedes acceder a la aplicación interactiva en Streamlit aquí:  
+🔗 [APP RENDER](https://vehicles-us-ocm21.onrender.com)
+
+
+
+
+
